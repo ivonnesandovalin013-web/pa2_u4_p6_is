@@ -20,7 +20,7 @@ public class NotificacionService {
     }
 
     public List<Notificacion> buscarTodos(){
-        return (List<Notificacion>) this.notificacionRepositoryImpl.findAll();
+        return this.notificacionRepositoryImpl.findAll().list();
     }
 
     public Notificacion buscarPorId(Integer id){
